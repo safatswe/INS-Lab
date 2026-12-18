@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+    <h1>Simple Calculator</h1>
+
+    <form id="calculatorForm">
+        <label>First Number:</label>
+        <input type="number" id="num1" required>
+
+        <br><br>
+
+        <label>Second Number:</label>
+        <input type="number" id="num2" required>
+
+        <br><br>
+
+        <label>Operation:</label>
+        <select id="operation">
+            <option value="add">Addition</option>
+            <option value="subtract">Subtraction</option>
+            <option value="multiply">Multiplication</option>
+            <option value="divide">Division</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Calculate</button>
+    </form>
+
+    <h2 id="result"></h2>
+
+    <script>
+        document.getElementById("calculatorForm")
+            .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            let operation = document.getElementById("operation").value;
+
+            let answer;
+
+            if (operation === "add") {
+                answer = a + b;
+            } else if (operation === "subtract") {
+                answer = a - b;
+            } else if (operation === "multiply") {
+                answer = a * b;
+            } else if (operation === "divide") {
+                answer = b === 0 ? "Cannot divide by zero" : a / b;
+            }
+
+            document.getElementById("result").innerText =
+                "Result: " + answer;
+        });
+    </script>
+</body>
+</html>
+
