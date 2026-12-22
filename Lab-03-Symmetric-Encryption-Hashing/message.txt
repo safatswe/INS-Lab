@@ -1,0 +1,4 @@
+This is a secret message for AES encryption.
+Symmetric encryption protects confidential information.
+AES is a widely used encryption algorithm.
+We will test different encryption modes using OpenSSL.

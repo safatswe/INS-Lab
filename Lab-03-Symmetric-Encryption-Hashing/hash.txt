@@ -1,0 +1,2 @@
+This is a message for testing cryptographic hash algorithms.
+We will generate MD5, SHA-1, and SHA-256 message digests.

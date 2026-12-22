@@ -1,0 +1,2 @@
+Uhe quick brown fox jumps over the lazy dog.
+This file is used to test the randomness property of cryptographic hash functions.
