@@ -1,0 +1,3 @@
+This is a sample message for Lab 4.
+We are testing AES encryption, RSA encryption,
+digital signatures, and SHA-256 hashing using Python.
