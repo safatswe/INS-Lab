@@ -1,0 +1,81 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number: 4097 (0x1001)
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=BD, ST=Mymensingh, L=Mymensingh, O=SUST, OU=CSE-478, CN=My Lab Root CA
+        Validity
+            Not Before: Dec 25 03:22:39 2026 GMT
+            Not After : Dec 25 03:22:39 2027 GMT
+        Subject: C=BD, ST=Mymensingh, O=SUST, OU=CSE-478, CN=webserverlab.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:c5:44:c2:49:43:26:f9:b8:d2:b0:41:aa:87:61:
+                    7c:3e:af:f8:ae:c0:bf:82:85:8f:a6:64:a9:c3:b3:
+                    bd:58:f9:1b:45:2b:d7:5d:0c:27:e2:db:4c:ef:b5:
+                    85:ff:bf:57:c9:d3:a9:8b:77:d1:9b:85:7c:ef:0f:
+                    8a:3f:ef:0e:a7:c8:7f:d7:93:9e:21:ce:1c:33:4d:
+                    f9:d9:fb:cb:47:c1:3a:24:a6:b5:5f:5c:6b:9f:69:
+                    cd:d9:75:2d:ba:92:a6:12:36:b2:0a:ad:8e:d5:88:
+                    98:ca:f5:99:f3:ee:00:17:72:1a:73:3b:9d:33:b6:
+                    ad:f6:c4:f7:e5:c4:95:ee:90:2f:6b:0e:71:54:2a:
+                    e7:7e:f7:34:27:1f:cd:ad:e6:bb:31:50:4e:12:4e:
+                    08:44:be:1a:38:97:04:d5:a2:9c:d7:8f:0a:6e:6c:
+                    81:ec:84:03:a6:31:93:f3:79:4a:b6:0a:95:54:5a:
+                    3a:4f:9f:b3:3a:d4:f4:ad:b7:24:a4:03:75:a3:fe:
+                    81:62:ea:bc:1d:d3:ea:55:12:d1:6a:30:c8:9f:43:
+                    f4:a3:3c:56:58:2c:94:45:ea:5a:8c:b4:dc:d2:4e:
+                    89:1a:d4:33:de:bd:60:ed:c8:af:9a:cc:1c:31:ff:
+                    c9:52:fd:d6:fc:cf:09:0b:14:6c:40:0e:e0:60:80:
+                    0c:f7
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                52:CD:0C:F5:7F:90:31:15:7D:2E:A1:55:C6:97:D5:42:3F:15:C7:AC
+            X509v3 Authority Key Identifier: 
+                44:37:F5:9D:3B:47:1A:33:17:FF:68:BB:3E:34:95:AC:07:A8:3B:EB
+            X509v3 Subject Alternative Name: 
+                DNS:webserverlab.com
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        77:14:f7:45:7b:11:fd:8a:b1:69:a0:6f:30:99:f2:1b:1c:f8:
+        16:f8:88:5b:7c:32:15:a2:10:cf:e7:09:7d:68:ae:ad:c1:1b:
+        07:77:13:7c:4f:9c:a8:a2:1b:5a:5d:cd:60:67:10:be:cc:f4:
+        6e:fc:75:28:48:fc:7b:ba:34:38:b4:72:00:d3:fb:55:1f:3a:
+        b5:53:7b:90:6d:c0:41:2d:e2:7b:39:6b:0c:d7:41:bb:23:dc:
+        37:d9:c5:d5:65:2b:50:ea:09:3e:0c:fe:ae:c6:c3:b9:0a:53:
+        c8:e5:24:54:bf:7e:c4:72:3a:30:1c:c5:46:d2:3e:89:b2:2d:
+        17:e3:ff:26:ec:83:c3:14:8d:30:9c:79:e8:9e:86:a6:9d:b3:
+        b9:56:ff:de:1d:bc:b4:17:e3:db:75:0e:1e:a2:d4:94:ca:23:
+        40:01:fd:5d:d7:3b:c6:47:41:51:a6:e7:09:46:3d:56:40:84:
+        10:34:4b:54:f4:8e:10:c9:97:f8:16:23:a4:f2:59:df:de:57:
+        46:41:e1:08:4f:0e:53:aa:cb:fc:11:4a:41:48:71:04:6b:b0:
+        38:89:06:e7:c0:f7:8f:8e:66:a8:58:65:da:59:cd:4e:c8:ed:
+        28:e2:c0:e9:d4:33:91:86:01:c2:81:0f:9e:41:26:cc:f2:a1:
+        9f:83:6a:f0
+-----BEGIN CERTIFICATE-----
+MIIDtTCCAp2gAwIBAgICEAEwDQYJKoZIhvcNAQELBQAwcTELMAkGA1UEBhMCQkQx
+EzARBgNVBAgMCk15bWVuc2luZ2gxEzARBgNVBAcMCk15bWVuc2luZ2gxDTALBgNV
+BAoMBFNVU1QxEDAOBgNVBAsMB0NTRS00NzgxFzAVBgNVBAMMDk15IExhYiBSb290
+IENBMB4XDTI2MTIyNTAzMjIzOVoXDTI3MTIyNTAzMjIzOVowXjELMAkGA1UEBhMC
+QkQxEzARBgNVBAgMCk15bWVuc2luZ2gxDTALBgNVBAoMBFNVU1QxEDAOBgNVBAsM
+B0NTRS00NzgxGTAXBgNVBAMMEHdlYnNlcnZlcmxhYi5jb20wggEiMA0GCSqGSIb3
+DQEBAQUAA4IBDwAwggEKAoIBAQDFRMJJQyb5uNKwQaqHYXw+r/iuwL+ChY+mZKnD
+s71Y+RtFK9ddDCfi20zvtYX/v1fJ06mLd9GbhXzvD4o/7w6nyH/Xk54hzhwzTfnZ
++8tHwTokprVfXGufac3ZdS26kqYSNrIKrY7ViJjK9Znz7gAXchpzO50ztq32xPfl
+xJXukC9rDnFUKud+9zQnH82t5rsxUE4STghEvho4lwTVopzXjwpubIHshAOmMZPz
+eUq2CpVUWjpPn7M61PSttySkA3Wj/oFi6rwd0+pVEtFqMMifQ/SjPFZYLJRF6lqM
+tNzSToka1DPevWDtyK+azBwx/8lS/db8zwkLFGxADuBggAz3AgMBAAGjajBoMAkG
+A1UdEwQCMAAwHQYDVR0OBBYEFFLNDPV/kDEVfS6hVcaX1UI/FcesMB8GA1UdIwQY
+MBaAFEQ39Z07RxozF/9ouz40lawHqDvrMBsGA1UdEQQUMBKCEHdlYnNlcnZlcmxh
+Yi5jb20wDQYJKoZIhvcNAQELBQADggEBAHcU90V7Ef2KsWmgbzCZ8hsc+Bb4iFt8
+MhWiEM/nCX1orq3BGwd3E3xPnKiiG1pdzWBnEL7M9G78dShI/Hu6NDi0cgDT+1Uf
+OrVTe5BtwEEt4ns5awzXQbsj3DfZxdVlK1DqCT4M/q7Gw7kKU8jlJFS/fsRyOjAc
+xUbSPomyLRfj/ybsg8MUjTCceeiehqads7lW/94dvLQX49t1Dh6i1JTKI0AB/V3X
+O8ZHQVGm5wlGPVZAhBA0S1T0jhDJl/gWI6TyWd/eV0ZB4QhPDlOqy/wRSkFIcQRr
+sDiJBufA94+OZqhYZdpZzU7I7SjiwOnUM5GGAcKBD55BJszyoZ+DavA=
+-----END CERTIFICATE-----
